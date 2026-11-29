@@ -20,6 +20,7 @@ Tài liệu giúp nhóm kiểm tra:
 | FR-STU-01 / AC-07–AC-08 | TS-091–TS-092 | 3.3, 3.4 | MS-01 | Q-01 |
 | FR-STU-02 / AC-01–AC-03, AC-06 | TS-007–TS-009, TS-012 | 3.3, 3.4 | MS-01 | Q-01 |
 | FR-STU-02 / AC-07 | TS-093 | 3.3, 3.4 | MS-01 | Q-01 |
+| FR-STU-02 / AC-08 | TS-110 | 3.3, 3.4 | MS-01 | Q-01 |
 | FR-STU-02 / AC-04–AC-05 | TS-010–TS-011 | 4.4 | MS-02 | Q-01 |
 | FR-STU-03 / AC-01–AC-02 | TS-013–TS-014 | 4.4 | MS-02 | Q-01 |
 | FR-STU-03 / AC-03–AC-06 | TS-015–TS-018 | 5.2, 5.4 | MS-03 | Q-01 |
@@ -41,6 +42,7 @@ Tài liệu giúp nhóm kiểm tra:
 | FR-SEC-01 / AC-01, AC-04 | TS-053, TS-056 | 3.2 | MS-01 | Q-04 |
 | FR-SEC-01 / AC-02–AC-03 | TS-054–TS-055 | 6.2 | MS-04 | Q-04 |
 | FR-SEC-01 / AC-05–AC-06 | TS-057–TS-058 | 3.2 | MS-01 | Q-04 |
+| FR-SEC-01 / AC-07 | TS-111 | 6.2 | MS-04 | Q-04 |
 | FR-SEC-02 / AC-01–AC-04 | TS-059–TS-062 | 6.2 | MS-04 | Q-04 |
 | FR-SEC-02 / AC-05–AC-06 | TS-108–TS-109 | 6.2 | MS-04 | Q-04 |
 | FR-SEC-03 / AC-01–AC-04 | TS-087–TS-090 | 3.2 | MS-01 | Q-04 |
@@ -49,7 +51,8 @@ Tài liệu giúp nhóm kiểm tra:
 
 | Proposed Feature | Acceptance Criteria | Test Scenario | Workflow | Baseline Status |
 |---|---|---|---|---|
-| Request Reopening | FR-STU-03/AC-07–AC-10 (Proposed) | TS-083–TS-086 (Proposed) | WF-08 | Excluded from Current Baseline |
+| Request Reopening — Main Flow | FR-STU-03/AC-07–AC-10 (Proposed) | TS-083–TS-086 (Proposed) | WF-08 | Excluded from Current Baseline |
+| Request Reopening — Error Flows | FR-STU-03/AC-11–AC-12 (Proposed) | TS-112–TS-113 (Proposed) | WF-08 | Excluded from Current Baseline |
 
 **Note:** Mapping above is maintained for future scope evaluation and is not used for current milestone acceptance, committed effort or release gate evaluation.
 

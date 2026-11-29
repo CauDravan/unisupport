@@ -120,6 +120,8 @@ Các kịch bản dưới đây bao phủ các AC đang có trong `functional-re
 | `TS-109` |  | `FR-SEC-02/AC-06` | Có thao tác cập nhật dữ liệu và môi trường test cho phép mô phỏng gián đoạn trong lúc ghi lịch sử. | Làm gián đoạn thao tác trong lúc ghi lịch sử; kiểm tra dữ liệu chính và Audit Log sau sự cố. | Hệ thống không tạo Audit Log sai lệch so với thay đổi dữ liệu thực tế; trạng thái dữ liệu và log không thể hiện mâu thuẫn. | Có |
 | `TS-110` |  | `FR-STU-02/AC-08` | Student mở Request chưa có lịch sử cập nhật. | Mở Request History khi không có activity. | Hệ thống hiển thị trạng thái lịch sử trống có giải thích, không để trang trống không rõ nghĩa. | Có |
 | `TS-111` |  | `FR-SEC-01/AC-07` | Role của user được thay đổi trong phiên đang hoạt động. | Thử thao tác chức năng theo quyền cũ sau khi Role đã thay đổi. | Hệ thống áp dụng quyền mới và từ chối thao tác không còn được phép. | Có |
+| `TS-112` |  | `FR-STU-03/AC-11 (Proposed)` | Student đăng nhập; có Request thử nghiệm thuộc tài khoản khác; WF-08 chưa được đưa vào baseline. | Student thử gửi yêu cầu Reopening cho Request không thuộc tài khoản của mình. | Hệ thống từ chối thao tác, không tạo yêu cầu Reopening và không tiết lộ dữ liệu ngoài quyền truy cập. | Có |
+| `TS-113` |  | `FR-STU-03/AC-12 (Proposed)` | Student đăng nhập; Request thuộc tài khoản đang ở Status khác `Closed`; WF-08 chưa được đưa vào baseline. | Student thử gửi yêu cầu Reopening cho Request chưa Closed. | Hệ thống từ chối thao tác và không tạo yêu cầu Reopening. | Có |
 
 ## 4. Non-Functional Test Scenarios
 

@@ -245,6 +245,16 @@ Các Business Rules và Acceptance Criteria dưới đây được lưu giữ đ
 - FR-STU-03/AC-09: Staff có thể xem xét yêu cầu Reopening và ghi nhận quyết định chấp nhận hoặc từ chối.
 - FR-STU-03/AC-10: Khi yêu cầu Reopening được chấp nhận, Request được tiếp tục xử lý theo quy trình đã thống nhất và thông tin về quyết định được lưu lại.
 
+**Proposed Alternative and Error Flows**
+
+- EF-04: Nếu Student cố yêu cầu Reopening cho Request không thuộc tài khoản của mình, hệ thống từ chối thao tác và không ghi nhận yêu cầu.
+- EF-05: Nếu Request không ở trạng thái `Closed`, hệ thống không tiếp nhận yêu cầu Reopening.
+
+**Proposed Acceptance Criteria — Error Flows**
+
+- FR-STU-03/AC-11 (Proposed): Hệ thống từ chối yêu cầu Reopening đối với Request không thuộc tài khoản Student đang đăng nhập và không tạo yêu cầu Reopening.
+- FR-STU-03/AC-12 (Proposed): Hệ thống từ chối yêu cầu Reopening đối với Request chưa ở trạng thái `Closed` và không tạo yêu cầu Reopening.
+
 **Related Workflow:** WF-08 — Request Reopening (Proposed)
 
 **Related Test Scenarios:** TS-083–TS-086 (Proposed / Not included in current release gate)
