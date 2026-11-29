@@ -1,6 +1,6 @@
 # WF-08 — Request Reopening (Proposed)
 
-> **Status: Proposed — excluded from current baseline pending Sponsor/Client and team confirmation.** This workflow is a draft for documenting the newly proposed reopening function, not an approved process.
+> **Status: Proposed — excluded from current baseline pending Sponsor/Client and team confirmation.** This Workflow is a draft for documenting the newly proposed reopening function, not an approved process.
 
 ## 1. Purpose
 
@@ -47,7 +47,7 @@ Student không hài lòng với kết quả xử lý của Request đã Closed v
 - Student chỉ yêu cầu Reopening cho Request thuộc tài khoản của mình và đang `Closed`.
 - Staff có trách nhiệm xem xét và ghi nhận quyết định.
 - Quyết định được lưu để theo dõi/audit.
-- Status quay lại sau khi chấp nhận Reopening cần được xác nhận; workflow này không tự quyết định tên Status hoặc quyền/định tuyến Staff.
+- Status quay lại sau khi chấp nhận Reopening cần được xác nhận; Workflow này không tự quyết định tên Status hoặc quyền/định tuyến Staff.
 
 ## 9. Related Requirements
 

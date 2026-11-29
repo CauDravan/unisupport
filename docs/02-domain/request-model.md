@@ -24,7 +24,7 @@ Request là đối tượng dữ liệu trung tâm của UniSupport, dùng để
 | Resolution | Thông tin về kết quả xử lý yêu cầu. |
 | Closed Date | Thời điểm yêu cầu được đóng. |
 
-**Note:** Department và Assigned Staff có thể chưa được xác định tại thời điểm Request được tạo hoặc trong quá trình chờ phân công.
+> **Note:** Department và Assigned Staff có thể chưa được xác định tại thời điểm Request được tạo hoặc trong quá trình chờ phân công.
 
 ## Request History
 

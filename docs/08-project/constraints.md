@@ -10,7 +10,7 @@ Các constraints được phân biệt theo nguồn và trạng thái, bao gồm
 
 | ID | Constraint | Basis / Status |
 |---|---|---|
-| PC-01 | Dự án được lập kế hoạch trong thời gian 15 tuần. | Proposed planning baseline; thời gian lập kế hoạch hiện tại trong Master Plan. |
+| PC-01 | Dự án được lập kế hoạch trong thời gian 23 tuần. | Proposed planning baseline; thời gian lập kế hoạch hiện tại trong Master Plan. |
 | PC-02 | Dự án có 4 Product Increment Milestones (MS-01 đến MS-04), với các ngày mục tiêu được xác định trong Master Plan. | Proposed schedule baseline; Master Plan Excel là nguồn lịch chi tiết. |
 | PC-03 | Các thay đổi về lịch phải được đánh giá tác động đến milestones, dependencies và effort trước khi được xem xét chấp thuận. | Project planning and change-control constraint. |
 

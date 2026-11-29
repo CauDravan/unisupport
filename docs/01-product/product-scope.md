@@ -6,13 +6,14 @@ UniSupport là hệ thống quản lý yêu cầu hỗ trợ sinh viên dành ch
 
 Trong giai đoạn hiện tại, UniSupport tập trung vào việc xây dựng prototype nhằm minh họa các chức năng và quy trình nghiệp vụ chính. Hệ thống phục vụ ba nhóm người dùng chính: Student, Staff và Management.
 
-Product Scope được xác định dựa trên Project Goal, các nhu cầu nghiệp vụ của Student, Staff và Management, cùng các yêu cầu và phạm vi đã được xác định trong bộ tài liệu planning của dự án.
+Product Scope được xác định dựa trên Project Goal, nhu cầu nghiệp vụ của Student, Staff và Management, cùng các yêu cầu và phạm vi đã được xác định trong Project Planning Documents.
 
 ## 2. In Scope
 
-User Authentication (FR-SEC-03) thuộc baseline hiện tại và được lập kế hoạch tại WBS 3.2 / MS-01.
+### Scope Notes
 
-Request Reopening (WF-08) là chức năng đề xuất, chưa thuộc baseline hiện tại. Các tài liệu Workflow và Test Scenarios liên quan được giữ lại để tham khảo và đánh giá trong tương lai. Chức năng này chỉ được đưa vào phạm vi triển khai khi có quyết định thông qua Change Management.
+- User Authentication (FR-SEC-03) thuộc baseline hiện tại và được lập kế hoạch tại WBS 3.2 / MS-01.
+- Request Reopening (WF-08) là chức năng đề xuất, chưa thuộc baseline hiện tại. Các tài liệu Workflow và Test Scenarios liên quan được giữ lại để tham khảo và đánh giá trong tương lai. Chức năng này chỉ được đưa vào phạm vi triển khai khi có quyết định thông qua Change Management.
 
 Các chức năng dưới đây thuộc phạm vi sản phẩm UniSupport trong giai đoạn hiện tại.
 
@@ -180,10 +181,10 @@ Phạm vi tập trung vào prototype để minh họa chức năng, quy trình n
 
 ## 4. Scope Boundaries and Constraints
 
-Các ràng buộc về kế hoạch và sản phẩm hiện được đề xuất được tóm tắt dưới đây. Thông tin chi tiết về tiến độ, khối lượng công việc, các cột mốc quan trọng và quản lý ràng buộc được lưu giữ trong Kế hoạch Tổng thể Dự án (Project Master Plan) và tệp constraints.md.
+Các Project Constraints liên quan đến sản phẩm và kế hoạch triển khai được tóm tắt dưới đây. Thông tin chi tiết về tiến độ, Effort, Milestones và các ràng buộc của dự án được trình bày trong Project Master Plan và `constraints.md`.
 
-- **Project Duration:** Kế hoạch cơ sở hiện tại dự kiến ​​kéo dài 15 tuần, như đã được ghi lại trong Master Plan.
-- **Effort Limit:** Giới hạn kế hoạch hiện tại là 320 giờ công, bao gồm 304 giờ công dự kiến ​​và 16 giờ công dự phòng.
+- **Project Duration:** Kế hoạch cơ sở hiện tại dự kiến kéo dài 23 tuần theo proposed planning baseline hiện tại.
+- **Effort Limit:** Effort Limit hiện tại là 320 giờ công, bao gồm 304 giờ công dự kiến ​​và 16 giờ công dự phòng.
 - **User Groups:** Sinh viên, Nhân viên và Ban quản lý nằm trong phạm vi sản phẩm hiện tại.
 - **Supported Devices:** Prototype được thiết kế để đánh giá và kiểm thử khả năng sử dụng trên cả thiết bị máy tính để bàn và thiết bị di động, tuân theo các yêu cầu đã xác định.
 - **Localization:** Phạm vi của nguyên mẫu bao gồm việc hỗ trợ tiếng Việt và tiếng Anh, tùy thuộc vào kết quả xác thực yêu cầu.

@@ -48,7 +48,7 @@ Nhóm xem xét từng Feedback theo các tiêu chí:
 - **Goal and Scope Alignment:** Mức độ đóng góp cho Product Goals và sự phù hợp với Product Scope.
 - **Severity:** Mức ảnh hưởng của Bug theo thang Critical/High/Medium/Low trong [Quality Plan](../09-quality/quality-plan.md). Severity không đồng nghĩa với Product Priority.
 - **Dependencies:** Các chức năng, Workflow, FR hoặc module phụ thuộc.
-- **Effort and Feasibility:** Effort dự kiến và khả năng thực hiện trong giới hạn 15 tuần, tối đa 320 person-hours.
+- **Effort and Feasibility:** Effort dự kiến và khả năng thực hiện trong giới hạn 23 tuần, tối đa 320 person-hours.
 
 Product Priority sử dụng định nghĩa High, Medium và Low trong [Product Backlog](../01-product/product-backlog.md), độc lập với Severity. Bug Severity áp dụng thang Critical/High/Medium/Low và targets trong [Quality Plan](../09-quality/quality-plan.md).
 

@@ -24,9 +24,9 @@ Các nguyên tắc quản lý bao gồm:
 - Mỗi Product Backlog Item (PBI) phải mô tả rõ chức năng cần có và giá trị dự kiến mang lại.
 - Mỗi PBI cần có Priority và liên kết với Functional Requirements hoặc các tài liệu nghiệp vụ liên quan.
 - Các PBI phải phù hợp với Product Scope và Project Goals.
-- Feedback từ Client và Stakeholders phải được ghi nhận, phân loại và đánh giá trước khi đưa vào Product Backlog.
+- Feedback từ Client và Stakeholders phải được ghi nhận, phân loại và đánh giá trước khi được đưa vào Product Backlog.
 - Priority có thể được điều chỉnh khi có thay đổi về nhu cầu, giá trị sản phẩm, phạm vi hoặc nguồn lực.
-- Các chức năng được lựa chọn triển khai phải phù hợp với giới hạn thời gian 15 tuần và ngân sách lao động tối đa 320 person-hours.
+- Các chức năng được lựa chọn triển khai phải phù hợp với giới hạn thời gian 23 tuần và ngân sách lao động tối đa 320 person-hours.
 - GitHub Issues được sử dụng để theo dõi các công việc cụ thể liên quan đến từng PBI.
 
 Việc cập nhật Product Backlog không đồng nghĩa với việc một chức năng đã được phê duyệt để triển khai. Những thay đổi ảnh hưởng đến Project Scope, effort hoặc kế hoạch cần được xem xét và chấp thuận theo quy trình Change Control.
@@ -231,11 +231,11 @@ Mọi thay đổi quan trọng cần có lý do và thông tin tham chiếu đ�
 
 ## 8. Scope and Implementation Notes
 
-Product Backlog hiện tại được xây dựng ở mức high-level để xác định các chức năng chính của prototype UniSupport.
+Product Backlog hiện tại được xây dựng ở mức tổng quan để xác định các chức năng chính của prototype UniSupport.
 
 Việc lựa chọn và triển khai chức năng phải tuân thủ các giới hạn sau:
 
-- Tổng thời gian dự án là 15 tuần.
+- Tổng thời gian dự án là 23 tuần theo proposed planning baseline hiện tại.
 - Tổng ngân sách lao động tối đa là 320 person-hours.
 - Prototype và testing sử dụng Simulated Data.
 - Hệ thống xem xét ba nhóm người dùng Student, Staff và Management.

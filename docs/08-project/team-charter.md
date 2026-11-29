@@ -20,7 +20,7 @@ nhóm cần rà soát và thống nhất lại tài liệu quản lý dự án t
 
 Nhóm sử dụng các giới hạn trong Project Proposal làm cơ sở lập kế hoạch:
 
--   **Project duration:** 15 tuần.
+-   **Project duration:** 23 tuần.
 -   **Delivery team for planning:** 4 vai trò giả định gồm Project
     Manager (PM), Business Analyst (BA), Front-end Developer (FE) và
     Back-end Developer (BE). Đây là cơ cấu mô phỏng để lập kế hoạch dự
@@ -181,7 +181,7 @@ phân bổ resources hoặc giới hạn 320 person-hours, Project Sponsor /
 Simulated Client là vai trò xem xét và phê duyệt trước khi nhóm cập nhật
 baseline hoặc triển khai thay đổi. PM điều phối và trình khuyến nghị,
 không tự phê duyệt CR thuộc nhóm này. Các thay đổi làm vượt phạm vi,
-thời gian 15 tuần hoặc giới hạn 320 person-hours không được tự động đưa
+thời gian 23 tuần hoặc giới hạn 320 person-hours không được tự động đưa
 vào kế hoạch.
 
 ### 7.2 Risk and Issue Escalation
@@ -304,7 +304,7 @@ Team Charter cần được rà soát khi có thay đổi đáng kể về cơ c
 **Document Location:** `docs/08-project/team-charter.md`
 
 **Related Documents:**
-- [Project Proposal](project_proposal.md)
+- [Project Proposal](project-proposal.md)
 - [Master Plan](master-plan.md)
 - [RACI Matrix](raci-matrix.md)
 - [Risk Register](risk-register.md)

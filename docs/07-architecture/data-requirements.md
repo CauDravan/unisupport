@@ -109,7 +109,7 @@ Vì vậy, Notification được ghi nhận là **data/design item cần xác nh
 - Request phải tuân thủ Status Flow trong `request-status.md`; Feedback phải liên kết đúng Request và chỉ được gửi sau khi Request Closed.
 - Thời hạn lưu trữ, archive/deletion và cách xử lý dữ liệu nhạy cảm phải tuân theo chính sách được Aurora University phê duyệt. Chính sách cụ thể hiện chưa có trong nguồn.
 
-## 12. Open Data Decisions
+## 12. Open Design Decisions
 
 | ID | Nội dung cần xác nhận | Tài liệu liên quan |
 |---|---|---|

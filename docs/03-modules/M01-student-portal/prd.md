@@ -50,7 +50,7 @@ Student có thể cung cấp thêm thông tin khi Staff yêu cầu để tiếp 
 - Cung cấp thông tin hoặc tài liệu bổ sung nếu cần.
 - Gửi thông tin bổ sung để Staff tiếp tục xử lý.
 
-**Expected Result:** Thông tin bổ sung được lưu vào đúng Request. Khi thông tin đã đầy đủ, Request có thể chuyển lại sang trạng thái In Progress theo workflow.
+**Expected Result:** Thông tin bổ sung được lưu vào đúng Request. Khi thông tin đã đầy đủ, Request có thể chuyển lại sang trạng thái In Progress theo Workflow.
 
 ### 3.4 Receive Notifications
 
@@ -82,9 +82,9 @@ Student có thể gửi Feedback về kết quả hỗ trợ sau khi Request đ�
 
 ## 5. Related Requirements
 
-- [FR-STU-01 – Request Submission](../../05-requirements/functional-requirements.md#fr-stu-01--request-submission)
-- [FR-STU-02 – Request Tracking and Notifications](../../05-requirements/functional-requirements.md#fr-stu-02--request-tracking-and-notifications)
-- [FR-STU-03 – Additional Information and Feedback](../../05-requirements/functional-requirements.md#fr-stu-03--additional-information-and-feedback)
+- [FR-STU-01 – Request Submission](../../05-requirements/functional-requirements.md#fr-stu-01--Request-submission)
+- [FR-STU-02 – Request Tracking and Notifications](../../05-requirements/functional-requirements.md#fr-stu-02--Request-tracking-and-notifications)
+- [FR-STU-03 – Additional Information and Feedback](../../05-requirements/functional-requirements.md#fr-stu-03--additional-information-and-Feedback)
 
 ## 6. Related Modules
 

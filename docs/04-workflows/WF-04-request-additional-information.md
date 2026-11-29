@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-Mô tả quy trình **Staff** yêu cầu **Student** bổ sung thông tin cần thiết để tiếp tục xử lý request.
+Mô tả quy trình **Staff** yêu cầu **Student** bổ sung thông tin cần thiết để tiếp tục xử lý Request.
 
 ## 2. Actors
 
@@ -12,14 +12,14 @@ Mô tả quy trình **Staff** yêu cầu **Student** bổ sung thông tin cần 
 
 ## 3. Trigger
 
-Staff đang xử lý request nhưng nhận thấy thông tin hiện tại chưa đủ để tiếp tục xử lý.
+Staff đang xử lý Request nhưng nhận thấy thông tin hiện tại chưa đủ để tiếp tục xử lý.
 
 ## 4. Preconditions
 
 * Request đã được tạo và tiếp nhận.
 * Request đã được assign cho Staff.
-* Staff đang xử lý request.
-* Staff xác định request cần thêm thông tin từ Student.
+* Staff đang xử lý Request.
+* Staff xác định Request cần thêm thông tin từ Student.
 
 ## 5. Input
 
@@ -36,25 +36,25 @@ Student cung cấp thông tin hoặc tài liệu được yêu cầu.
 
 ### Step 1 — Identify Missing Information
 
-Staff kiểm tra request và xác định thông tin còn thiếu hoặc chưa đủ để tiếp tục xử lý.
+Staff kiểm tra Request và xác định thông tin còn thiếu hoặc chưa đủ để tiếp tục xử lý.
 
 ### Step 2 — Request Additional Information
 
 Staff gửi yêu cầu bổ sung thông tin cho Student.
 
-System ghi nhận yêu cầu và cập nhật request sang trạng thái:
+System ghi nhận yêu cầu và cập nhật Request sang trạng thái:
 
 **Chờ bổ sung thông tin (Awaiting Information)**
 
 ### Step 3 — Notify Student
 
-System thông báo cho Student rằng request cần được bổ sung thông tin.
+System thông báo cho Student rằng Request cần được bổ sung thông tin.
 
 Student có thể xem nội dung yêu cầu và biết thông tin cần cung cấp.
 
 ### Step 4 — Provide Additional Information
 
-Student mở request và cung cấp thông tin được yêu cầu.
+Student mở Request và cung cấp thông tin được yêu cầu.
 
 Student có thể đính kèm tài liệu bổ sung nếu cần.
 
@@ -62,7 +62,7 @@ Student có thể đính kèm tài liệu bổ sung nếu cần.
 
 Student gửi thông tin bổ sung cho System.
 
-System lưu thông tin bổ sung vào request.
+System lưu thông tin bổ sung vào Request.
 
 ### Step 6 — Resume Processing
 
@@ -72,7 +72,7 @@ Request quay lại trạng thái:
 
 **Đang xử lý (In Progress)**
 
-Staff tiếp tục xử lý request dựa trên thông tin mới được cung cấp.
+Staff tiếp tục xử lý Request dựa trên thông tin mới được cung cấp.
 
 ### Step 7 — Record Request History
 
@@ -107,17 +107,17 @@ Nếu thông tin Student cung cấp đã đầy đủ:
 
 1. System lưu thông tin bổ sung.
 2. Request chuyển sang **In Progress**.
-3. Staff tiếp tục xử lý request.
+3. Staff tiếp tục xử lý Request.
 
 ## 8. Postconditions
 
 ### Successful
 
 * Student đã cung cấp thông tin được yêu cầu.
-* Thông tin bổ sung được lưu vào request.
+* Thông tin bổ sung được lưu vào Request.
 * Request chuyển lại sang **In Progress**.
 * Staff có đủ thông tin để tiếp tục xử lý.
-* Các hoạt động liên quan được lưu vào request history.
+* Các hoạt động liên quan được lưu vào Request History.
 
 ### Not Completed
 
@@ -127,26 +127,26 @@ Nếu thông tin Student cung cấp đã đầy đủ:
 ## 9. Business Rules
 
 * Staff phải xác định rõ thông tin cần Student bổ sung.
-* Khi yêu cầu bổ sung thông tin được tạo, request phải chuyển sang **Awaiting Information**.
-* Student phải được thông báo khi request cần bổ sung thông tin.
-* Thông tin Student cung cấp phải được lưu cùng request tương ứng.
-* Sau khi Student cung cấp đủ thông tin, request có thể quay lại **In Progress**.
-* Các yêu cầu bổ sung và thông tin được cung cấp phải được lưu vào request history.
+* Khi yêu cầu bổ sung thông tin được tạo, Request phải chuyển sang **Awaiting Information**.
+* Student phải được thông báo khi Request cần bổ sung thông tin.
+* Thông tin Student cung cấp phải được lưu cùng Request tương ứng.
+* Sau khi Student cung cấp đủ thông tin, Request có thể quay lại **In Progress**.
+* Các yêu cầu bổ sung và thông tin được cung cấp phải được lưu vào Request History.
 
 ## 10. Expected Outcome
 
-Student cung cấp đủ thông tin cần thiết để Staff tiếp tục xử lý request. Request chuyển từ **Awaiting Information** về **In Progress**, đồng thời toàn bộ quá trình bổ sung thông tin được lưu lại trong request history.
+Student cung cấp đủ thông tin cần thiết để Staff tiếp tục xử lý Request. Request chuyển từ **Awaiting Information** về **In Progress**, đồng thời toàn bộ quá trình bổ sung thông tin được lưu lại trong Request History.
 
 ## 11. Related Requirements
 
-* [FR-STA-03 – Request Processing, Transfer and Resolution](../05-requirements/functional-requirements.md#fr-sta-03--request-processing-transfer-and-resolution)
-* [FR-STU-03 – Additional Information and Feedback](../05-requirements/functional-requirements.md#fr-stu-03--additional-information-and-feedback)
+* [FR-STA-03 – Request Processing, Transfer and Resolution](../05-requirements/functional-requirements.md#fr-sta-03--Request-processing-transfer-and-resolution)
+* [FR-STU-03 – Additional Information and Feedback](../05-requirements/functional-requirements.md#fr-stu-03--additional-information-and-Feedback)
 
 * [AC-06 — Staff yêu cầu Student bổ sung thông tin](../06-acceptance/acceptance-criteria.md#ac-06)
 * [AC-07 — Student cung cấp thông tin bổ sung](../06-acceptance/acceptance-criteria.md#ac-07)
 
 ## 12. Next Workflow
 
-Sau khi Student cung cấp đủ thông tin, request quay lại:
+Sau khi Student cung cấp đủ thông tin, Request quay lại:
 
 * [WF-03 – Process Request](../04-workflows/WF-03-process-request.md)

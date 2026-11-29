@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-Mô tả quy trình **Staff** hoàn thành việc xử lý request, ghi nhận kết quả và đóng request sau khi request đã được giải quyết.
+Mô tả quy trình **Staff** hoàn thành việc xử lý Request, ghi nhận kết quả và đóng Request sau khi Request đã được giải quyết.
 
 ## 2. Actors
 
@@ -11,7 +11,7 @@ Mô tả quy trình **Staff** hoàn thành việc xử lý request, ghi nhận k
 
 ## 3. Trigger
 
-Staff hoàn thành việc xử lý request và xác định rằng yêu cầu của Student đã được giải quyết.
+Staff hoàn thành việc xử lý Request và xác định rằng yêu cầu của Student đã được giải quyết.
 
 ## 4. Preconditions
 
@@ -26,45 +26,45 @@ Staff cung cấp:
 
 * Request ID
 * Resolution / Kết quả xử lý
-* Thông tin cần thiết để hoàn tất request
+* Thông tin cần thiết để hoàn tất Request
 
-System sử dụng thông tin request hiện tại để cập nhật trạng thái và lưu lịch sử.
+System sử dụng thông tin Request hiện tại để cập nhật trạng thái và lưu lịch sử.
 
 ## 6. Main Flow
 
 ### Step 1 — Complete Request Processing
 
-Staff hoàn thành các công việc cần thiết để giải quyết request.
+Staff hoàn thành các công việc cần thiết để giải quyết Request.
 
 ### Step 2 — Record Resolution
 
-Staff ghi nhận kết quả xử lý của request.
+Staff ghi nhận kết quả xử lý của Request.
 
-Thông tin này cho biết request đã được giải quyết như thế nào.
+Thông tin này cho biết Request đã được giải quyết như thế nào.
 
 ### Step 3 — Mark Request as Resolved
 
-System cập nhật request sang trạng thái:
+System cập nhật Request sang trạng thái:
 
 **Đã giải quyết (Resolved)**
 
-Thay đổi trạng thái và kết quả xử lý được lưu vào request history.
+Thay đổi trạng thái và kết quả xử lý được lưu vào Request History.
 
 ### Step 4 — Review Resolution
 
-Staff kiểm tra lại kết quả xử lý và xác nhận request đã có thể được hoàn tất.
+Staff kiểm tra lại kết quả xử lý và xác nhận Request đã có thể được hoàn tất.
 
 ### Step 5 — Close Request
 
-Staff thực hiện đóng request.
+Staff thực hiện đóng Request.
 
-System cập nhật request sang trạng thái:
+System cập nhật Request sang trạng thái:
 
 **Đã đóng (Closed)**
 
 ### Step 6 — Record Closure
 
-System lưu thông tin đóng request, bao gồm:
+System lưu thông tin đóng Request, bao gồm:
 
 * Closed Date
 * Current Status
@@ -73,15 +73,15 @@ System lưu thông tin đóng request, bao gồm:
 
 ### Step 7 — Notify Student
 
-System cập nhật thông tin request để Student có thể biết request đã được hoàn tất và đóng.
+System cập nhật thông tin Request để Student có thể biết Request đã được hoàn tất và đóng.
 
 ## 7. Alternative Flows
 
 ### A1 — Request Is Not Resolved
 
-Nếu Staff xác định request chưa được giải quyết hoàn toàn:
+Nếu Staff xác định Request chưa được giải quyết hoàn toàn:
 
-1. Staff không chuyển request sang **Resolved**.
+1. Staff không chuyển Request sang **Resolved**.
 2. Request tiếp tục ở trạng thái **In Progress**.
 3. Staff tiếp tục xử lý theo **WF-03 — Process Request**.
 
@@ -89,18 +89,18 @@ Nếu Staff xác định request chưa được giải quyết hoàn toàn:
 
 Nếu Staff nhận thấy vẫn cần thông tin từ Student:
 
-1. Staff không đóng request.
+1. Staff không đóng Request.
 2. Request được chuyển sang **WF-04 — Request Additional Information**.
 3. Request chuyển sang trạng thái **Awaiting Information**.
-4. Sau khi có đủ thông tin, Staff tiếp tục xử lý request.
+4. Sau khi có đủ thông tin, Staff tiếp tục xử lý Request.
 
 ### A3 — Request Requires Transfer
 
-Nếu Staff xác định request cần được xử lý bởi Department hoặc Staff khác:
+Nếu Staff xác định Request cần được xử lý bởi Department hoặc Staff khác:
 
-1. Staff không đóng request.
+1. Staff không đóng Request.
 2. Request được chuyển sang **WF-05 — Transfer Request**.
-3. Staff mới tiếp tục xử lý request.
+3. Staff mới tiếp tục xử lý Request.
 
 ## 8. Postconditions
 
@@ -112,30 +112,30 @@ Nếu Staff xác định request cần được xử lý bởi Department hoặc
 * Request được chuyển sang **Closed**.
 * Closed Date được ghi nhận.
 * Toàn bộ lịch sử xử lý được giữ lại.
-* Student có thể xem trạng thái cuối cùng của request.
+* Student có thể xem trạng thái cuối cùng của Request.
 
 ### Not Completed
 
 * Request chưa được đóng.
-* Request tiếp tục ở **In Progress** hoặc chuyển sang workflow phù hợp.
+* Request tiếp tục ở **In Progress** hoặc chuyển sang Workflow phù hợp.
 
 ## 9. Business Rules
 
 * Request chỉ được chuyển sang **Resolved** khi Staff đã hoàn thành việc xử lý.
-* Resolution phải được ghi nhận trước khi request được đóng.
+* Resolution phải được ghi nhận trước khi Request được đóng.
 * Request phải ở trạng thái **Resolved** trước khi chuyển sang **Closed**.
-* Closed Date phải được ghi nhận khi request được đóng.
-* Các thay đổi về status và resolution phải được lưu vào request history.
-* Request đã **Closed** không tiếp tục được xử lý như một request đang hoạt động.
+* Closed Date phải được ghi nhận khi Request được đóng.
+* Các thay đổi về Status và resolution phải được lưu vào Request History.
+* Request đã **Closed** không tiếp tục được xử lý như một Request đang hoạt động.
 
 ## 10. Expected Outcome
 
-Request được giải quyết và đóng thành công. System lưu lại **Resolution, Closed Date, Status và Request History**, cho phép Student theo dõi kết quả cuối cùng của request.
+Request được giải quyết và đóng thành công. System lưu lại **Resolution, Closed Date, Status và Request History**, cho phép Student theo dõi kết quả cuối cùng của Request.
 
 ## 11. Related Requirements
 
-* [FR-STA-03 – Request Processing, Transfer and Resolution](../05-requirements/functional-requirements.md#fr-sta-03--request-processing-transfer-and-resolution)
-* [FR-STU-02 – Request Tracking and Notifications](../05-requirements/functional-requirements.md#fr-stu-02--request-tracking-and-notifications)
+* [FR-STA-03 – Request Processing, Transfer and Resolution](../05-requirements/functional-requirements.md#fr-sta-03--Request-processing-transfer-and-resolution)
+* [FR-STU-02 – Request Tracking and Notifications](../05-requirements/functional-requirements.md#fr-stu-02--Request-tracking-and-notifications)
 
 * [AC-05 — Staff thay đổi Request Status](../06-acceptance/acceptance-criteria.md#ac-05)
 * [AC-09 — Staff hoàn tất và đóng Request](../06-acceptance/acceptance-criteria.md#ac-09)
@@ -143,6 +143,6 @@ Request được giải quyết và đóng thành công. System lưu lại **Res
 
 ## 12. Next Workflow
 
-Sau khi request được đóng:
+Sau khi Request được đóng:
 
 * [WF-07 – Feedback](../04-workflows/WF-07-feedback.md)

@@ -139,7 +139,7 @@ Bảng này liên kết 14 Acceptance Criteria tổng quát trong `acceptance-cr
 4. Milestone phải phản ánh kế hoạch thực hiện trong Master Plan, không tự gán Milestone cho các yêu cầu chưa được chốt.
 5. Quotation ID được map theo hạng mục Q-xx trong `quotation.xlsx`; mã tham chiếu không đồng nghĩa với giá hoặc quotation được phê duyệt.
 6. `functional-requirements.md` là authoritative source cho detailed AC; các tài liệu acceptance khác phải đồng bộ từ nguồn này.
-6. Khi Requirement, Acceptance Criteria, Test Scenario hoặc WBS thay đổi, nhóm cần cập nhật Traceability Matrix để bảo đảm các tài liệu thống nhất.
+7. Khi Requirement, Acceptance Criteria, Test Scenario hoặc WBS thay đổi, nhóm cần cập nhật Traceability Matrix để bảo đảm các tài liệu thống nhất.
 
 ## 5. Items Requiring Confirmation
 

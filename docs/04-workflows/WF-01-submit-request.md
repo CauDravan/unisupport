@@ -64,17 +64,17 @@ Student có thể đính kèm các tài liệu liên quan, chẳng hạn như h�
 
 Student kiểm tra thông tin và gửi yêu cầu.
 
-Hệ thống kiểm tra các trường thông tin bắt buộc trước khi tạo request.
+Hệ thống kiểm tra các trường thông tin bắt buộc trước khi tạo Request.
 
 ### Step 6 — Validate Request
 
-Nếu thông tin bắt buộc còn thiếu, hệ thống không tạo request và thông báo cho Student biết thông tin cần bổ sung.
+Nếu thông tin bắt buộc còn thiếu, hệ thống không tạo Request và thông báo cho Student biết thông tin cần bổ sung.
 
-Nếu thông tin hợp lệ, hệ thống tiếp tục tạo request.
+Nếu thông tin hợp lệ, hệ thống tiếp tục tạo Request.
 
 ### Step 7 — Create Request
 
-Hệ thống tạo một request mới và lưu các thông tin liên quan.
+Hệ thống tạo một Request mới và lưu các thông tin liên quan.
 
 Request được ghi nhận với:
 
@@ -104,7 +104,7 @@ Nếu Student chưa nhập đầy đủ thông tin bắt buộc:
 1. Hệ thống xác định các trường còn thiếu.
 2. Hệ thống hiển thị thông báo cho Student.
 3. Student bổ sung thông tin.
-4. Student gửi lại request.
+4. Student gửi lại Request.
 
 ### A2 — Attachment Validation Failed
 
@@ -113,7 +113,7 @@ Nếu tệp đính kèm không đáp ứng yêu cầu của hệ thống:
 1. Hệ thống từ chối tệp không hợp lệ.
 2. Hệ thống thông báo lý do.
 3. Student có thể xóa tệp hoặc chọn tệp khác.
-4. Student tiếp tục gửi request.
+4. Student tiếp tục gửi Request.
 
 ## 8. Postconditions
 
@@ -123,7 +123,7 @@ Nếu tệp đính kèm không đáp ứng yêu cầu của hệ thống:
 * Request có một Request ID duy nhất.
 * Request được lưu với thông tin do Student cung cấp.
 * Request có trạng thái **Đã tiếp nhận**.
-* Student biết request đã được hệ thống tiếp nhận.
+* Student biết Request đã được hệ thống tiếp nhận.
 
 ### Failed
 
@@ -133,20 +133,20 @@ Nếu tệp đính kèm không đáp ứng yêu cầu của hệ thống:
 ## 9. Business Rules
 
 * Request phải có các thông tin bắt buộc trước khi được tạo.
-* Mỗi request phải có một Request ID.
+* Mỗi Request phải có một Request ID.
 * Request mới bắt đầu ở trạng thái **Đã tiếp nhận**.
-* Attachment phải được liên kết với request tương ứng.
-* Student chỉ có thể tạo request cho tài khoản của mình.
+* Attachment phải được liên kết với Request tương ứng.
+* Student chỉ có thể tạo Request cho tài khoản của mình.
 * Request và dữ liệu liên quan phải được bảo vệ theo quyền truy cập của người dùng.
 
 ## 10. Expected Outcome
 
-Student gửi thành công một request và nhận được **Request ID** để sử dụng cho việc theo dõi request trong các workflow tiếp theo.
+Student gửi thành công một Request và nhận được **Request ID** để sử dụng cho việc theo dõi Request trong các Workflow tiếp theo.
 
 ## 11. Related Requirements
 
-* [FR-STU-01 – Request Submission](../05-requirements/functional-requirements.md#fr-stu-01--request-submission)
-* [FR-STU-02 – Request Tracking and Notifications](../05-requirements/functional-requirements.md#fr-stu-02--request-tracking-and-notifications)
+* [FR-STU-01 – Request Submission](../05-requirements/functional-requirements.md#fr-stu-01--Request-submission)
+* [FR-STU-02 – Request Tracking and Notifications](../05-requirements/functional-requirements.md#fr-stu-02--Request-tracking-and-notifications)
 
 * [AC-01 — Student gửi yêu cầu đầy đủ](../06-acceptance/acceptance-criteria.md#ac-01)
 * [AC-02 — Student gửi thông tin chưa đầy đủ](../06-acceptance/acceptance-criteria.md#ac-02)
@@ -154,6 +154,6 @@ Student gửi thành công một request và nhận được **Request ID** đ�
 
 ## 12. Next Workflow
 
-Sau khi request được tạo và tiếp nhận, request sẽ được chuyển sang:
+Sau khi Request được tạo và tiếp nhận, Request sẽ được chuyển sang:
 
 * [WF-02 – Classify and Assign](../04-workflows/WF-02-classify-and-assign.md)

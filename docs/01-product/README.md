@@ -16,7 +16,7 @@ UniSupport được đề xuất nhằm tập trung hóa quy trình tiếp nhậ
 
 ## 2. Actor
 
-| Actor | Là ai | Cần gì từ hệ thống |
+| Actor | Description | System Needs |
 |---|---|---|
 | Student | Sinh viên của Aurora University | Gửi yêu cầu hỗ trợ, theo dõi trạng thái, nhận thông báo và phản hồi kết quả xử lý. |
 | Staff | Nhân viên phụ trách hỗ trợ sinh viên tại các phòng ban | Tiếp nhận, phân loại, phân công, xử lý và cập nhật tiến độ yêu cầu. |

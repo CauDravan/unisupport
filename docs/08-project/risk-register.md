@@ -6,7 +6,7 @@ Risk Register được sử dụng để nhận diện, đánh giá và theo dõ
 
 Tài liệu giúp nhóm chủ động chuẩn bị các biện pháp phòng ngừa và ứng phó, hạn chế ảnh hưởng của rủi ro đến project scope, schedule, effort và chất lượng deliverables.
 
-Risk Register áp dụng cho toàn bộ thời gian thực hiện dự án 15 tuần.
+Risk Register áp dụng cho toàn bộ thời gian thực hiện dự án 23 tuần.
 
 ## 2. Risk Assessment Method
 
@@ -83,6 +83,6 @@ Project Manager chịu trách nhiệm theo dõi Risk Register và phối hợp v
 - Khi xuất hiện rủi ro mới, nhóm cần ghi nhận và đánh giá trước khi quyết định biện pháp xử lý.
 - Khi Probability hoặc Impact thay đổi, Risk Level cần được đánh giá lại.
 - Các rủi ro có thể ảnh hưởng đến project scope, schedule hoặc giới hạn 320 person-hours cần được thông báo và thảo luận trong nhóm.
-- Các rủi ro có thể ảnh hưởng đến Phạm vi Dự án, Các cột mốc quan trọng, Tổng thời gian 15 tuần của dự án, hoặc Giới hạn nỗ lực tối đa 320 giờ-người phải được cả nhóm báo cáo, đánh giá và thảo luận để đưa ra các biện pháp ứng phó phù hợp.
+
 
 Risk Register có thể được cập nhật trong suốt vòng đời dự án nhằm phản ánh tình trạng thực tế và những thay đổi đã được thống nhất. Status `Open` ở bảng đăng ký chỉ thể hiện rủi ro đang được theo dõi; PM/Risk Owner cần cập nhật status sau khi response được thực hiện hoặc rủi ro không còn áp dụng. Tần suất review được thực hiện trong project review và khi có trigger ảnh hưởng đến baseline.

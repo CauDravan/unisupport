@@ -134,9 +134,9 @@ System thực hiện:
 
 ## 5. Related Functional Requirements
 
-- [FR-STA-01 – Request Classification and Assignment](../../05-requirements/functional-requirements.md#fr-sta-01--request-classification-and-assignment)
+- [FR-STA-01 – Request Classification and Assignment](../../05-requirements/functional-requirements.md#fr-sta-01--Request-classification-and-assignment)
 - [FR-STA-02 – Queue Management](../../05-requirements/functional-requirements.md#fr-sta-02--queue-management)
-- [FR-STA-03 – Request Processing, Transfer and Resolution](../../05-requirements/functional-requirements.md#fr-sta-03--request-processing-transfer-and-resolution)
+- [FR-STA-03 – Request Processing, Transfer and Resolution](../../05-requirements/functional-requirements.md#fr-sta-03--Request-processing-transfer-and-resolution)
 
 ## 6. Related Acceptance Criteria
 

@@ -90,7 +90,7 @@ Feedback được liên kết với Request tương ứng để Management có t
 
 ## 4. Related Functional Requirements
 
-- [FR-MGT-01 – Request Monitoring and Overdue Alerts](../../05-requirements/functional-requirements.md#fr-mgt-01--request-monitoring-and-overdue-alerts)
+- [FR-MGT-01 – Request Monitoring and Overdue Alerts](../../05-requirements/functional-requirements.md#fr-mgt-01--Request-monitoring-and-overdue-alerts)
 - [FR-MGT-02 – Performance and Management Reporting](../../05-requirements/functional-requirements.md#fr-mgt-02--performance-and-management-reporting)
 
 ## 5. Related Acceptance Criteria

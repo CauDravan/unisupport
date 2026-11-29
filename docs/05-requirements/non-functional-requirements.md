@@ -24,7 +24,7 @@ Các ngưỡng về thời gian phản hồi, tải đồng thời và usability
 
 | ID | Yêu cầu | Ngưỡng đo | Cách đo | Áp dụng cho |
 | --- | --- | --- | --- | --- |
-| `NFR-COMP-01` | Giao diện phải sử dụng được trên máy tính và thiết bị di động. | Các màn hình thuộc các workflow chính phải hiển thị và cho phép hoàn thành thao tác trên viewport desktop 1366 × 768 và mobile 360 × 800. Không có thành phần chức năng chính bị che khuất hoặc tràn ngang làm cản trở thao tác. Các viewport là Proposed baseline. | M01, M02, M03, M04 |
+| `NFR-COMP-01` | Giao diện phải sử dụng được trên máy tính và thiết bị di động. | Các màn hình thuộc các workflow chính phải hiển thị và cho phép hoàn thành thao tác trên viewport desktop 1366 × 768 và mobile 360 × 800. Không có thành phần chức năng chính bị che khuất hoặc tràn ngang làm cản trở thao tác. Các viewport là Proposed baseline. | Kiểm tra các Workflow chính trên hai viewport đã xác định; xác nhận các thành phần chức năng không bị che khuất hoặc tràn ngang gây cản trở thao tác. | M01, M02, M03, M04 |
 | `NFR-COMP-02` | Hệ thống phải xem xét hỗ trợ tiếng Việt và tiếng Anh theo phạm vi localization được đề xuất cho prototype và được xác định trong requirements baseline. | Các màn hình chính trong phạm vi prototype phải có khả năng hiển thị nội dung tiếng Việt và tiếng Anh theo phạm vi ngôn ngữ được nhóm thống nhất. | Chuyển lần lượt hai ngôn ngữ; đối chiếu danh sách màn hình và kiểm tra nội dung không bị thiếu, cắt hoặc tràn giao diện. | M01, M02, M03, M04 |
 
 ## 4. Security and Privacy

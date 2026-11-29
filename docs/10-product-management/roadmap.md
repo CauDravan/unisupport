@@ -78,7 +78,7 @@ Roadmap không tự tạo cam kết mới. Khi có Feedback hoặc đề xuất 
 
 ## 5. Future Considerations
 
-Các chức năng hoặc thay đổi chưa nằm trong bốn Product Increments hiện tại có thể được ghi nhận trong Product Backlog hoặc Future Considerations để xem xét sau. Việc xuất hiện trong danh sách này không đồng nghĩa với cam kết triển khai trong project hiện tại. Mọi nội dung cần được đánh giá theo Product Scope, thời gian 15 tuần, giới hạn 320 person-hours và quyết định của Project Sponsor / Simulated Client.
+Các chức năng hoặc thay đổi chưa nằm trong bốn Product Increments hiện tại có thể được ghi nhận trong Product Backlog hoặc Future Considerations để xem xét sau. Việc xuất hiện trong danh sách này không đồng nghĩa với cam kết triển khai trong project hiện tại. Mọi nội dung cần được đánh giá theo Product Scope, thời gian 23 tuần, giới hạn 320 person-hours và quyết định của Project Sponsor / Simulated Client.
 
 ## 6. Related Documents
 
