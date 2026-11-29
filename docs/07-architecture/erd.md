@@ -144,7 +144,7 @@ Status thể hiện giai đoạn xử lý; Priority thể hiện mức độ ả
 | ERD-OD-06 | Attachment cần lưu những metadata nào, nội dung tệp lưu ở đâu, định dạng/kích thước tối đa? | Chưa có schema hoặc chính sách tệp. |
 | ERD-OD-07 | Notification có cần được lưu thành bản ghi riêng không? | Yêu cầu có thông báo nhưng không mô tả notification lifecycle hoặc history. |
 | ERD-OD-08 | Due Date được xác định theo cấu hình/thỏa thuận nào và có cần lưu lịch sử thay đổi không? | Dashboard xác định overdue theo thời gian xử lý mục tiêu được cấu hình; chưa có SLA/configuration model. |
-| ERD-OD-09 | Audit Log cần ghi nhận truy cập nào ngoài các thay đổi Request? | Đề bài nhắc lịch sử truy cập và thay đổi; FR-SEC-02 mô tả các sự kiện quan trọng nhưng event catalog cần chốt. |
+| ERD-OD-09 | Audit Log cần ghi nhận truy cập nào ngoài các thay đổi Request? | Yêu cầu nghiệp vụ đề cập lịch sử truy cập và thay đổi; FR-SEC-02 mô tả các sự kiện quan trọng nhưng event catalog cần chốt. |
 | ERD-OD-10 | Retention, archive và deletion policy cho từng nhóm dữ liệu? | NFR-SEC-06 phụ thuộc chính sách Aurora University chưa được cung cấp. |
 | ERD-OD-11 | Request có thể được giữ ở Department khi chưa có Assigned Staff hay Assignment phải luôn có Staff? | WF-02 cho phép chưa có Staff phù hợp; FR-STA-01 lại yêu cầu người chịu trách nhiệm cụ thể. Quan hệ Assigned Staff hiện để nullable và cần nhóm xác nhận. |
 | ERD-OD-12 | WF-03 hay WF-06 là nơi cập nhật Request sang Resolved? | Cả hai workflow đều mô tả chuyển sang Resolved; cần thống nhất trước khi chốt state transition và audit event. |

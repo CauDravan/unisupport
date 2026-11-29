@@ -74,7 +74,7 @@ Audit Log phục vụ kiểm tra các hoạt động quan trọng và thay đổ
 - Timestamp – thời điểm thực hiện.
 - Đối tượng dữ liệu và thông tin/giá trị thay đổi liên quan.
 
-Các sự kiện được nêu rõ gồm thay đổi Status, Priority, Assignment và thông tin xử lý. Đề bài còn yêu cầu xem xét lịch sử truy cập và thay đổi; danh sách event audit đầy đủ cần được nhóm xác nhận.
+Các sự kiện được nêu rõ gồm thay đổi Status, Priority, Assignment và thông tin xử lý. Yêu cầu nghiệp vụ cũng đề cập việc xem xét lịch sử truy cập và thay đổi; danh sách event audit đầy đủ cần được nhóm xác nhận.
 
 **Phân biệt:** Request History / Activity tập trung vào tiến trình của từng Request; Audit Log phục vụ kiểm tra hoạt động và thay đổi dữ liệu. Hai nhóm có thể tham chiếu cùng một hành động nhưng không được mặc định đồng nhất về mục đích hoặc cách lưu trữ.
 
