@@ -182,11 +182,36 @@ Quy trình giải quyết bất đồng nội bộ của nhóm được quy đ�
 - [Traceability Matrix](../06-acceptance/traceability-matrix.md)
 
 
-## V4-06 — Escalation triggers and data-source limitations
+## V4-06 — Escalation thresholds and data-source limitations (2026-11-29)
 
-- PM escalation to the team: task is at least 1 working day overdue or a dependency threatens the milestone date.
-- Escalation to the simulated Sponsor: forecast milestone slip of 2 or more calendar days, scope change, or contingency usage reaching 8 of 16 hours (50%) while a milestone remains at risk.
-- Critical defect: notify PM and relevant owner immediately; do not wait for weekly reporting.
-- GitHub dashboard metrics are only considered reliable if the repository has matching labels and due-date fields. Until verified, report issue counts manually and state the source/limitation.
+The thresholds below are proposed internal team operating rules for monitoring the project. They are not client-approved commitments or operational SLAs.
 
-These are proposed team operating thresholds, not client-confirmed commitments.
+| Trigger | Threshold | Required action | Escalation recipient |
+|---|---|---|---|
+| Task delay | A task is at least 1 working day overdue against its recorded Planned finish | Task Owner updates the Issue with cause, impact, recovery plan and next update; informs PM | Task Owner → PM; PM coordinates with affected team members |
+| Milestone risk | Forecast milestone completion is at least 2 calendar days later than the baseline date | PM assesses dependency, schedule, deliverable and effort impact; records options and recommendation | PM → Project Team; Sponsor / Simulated Client if baseline change or decision is required |
+| Contingency usage while a milestone remains at risk | 8 of 16 contingency hours (50%) have been used | PM reviews remaining contingency, forecast effort and recovery options; records the decision/action | PM → Project Team; Sponsor / Simulated Client if baseline/cost/commitment changes are proposed |
+| Critical defect | A Critical defect is identified | Notify PM and relevant task owner immediately; record Bug and assess impact; affected deliverable is not represented as complete pending resolution or documented disposition | Reporter → PM and relevant BA/FE/BE owner; Sponsor / Simulated Client if acceptance or baseline is affected |
+| Scope/baseline change | Any proposed change to agreed scope, milestone, effort cap, resources or deliverable | Create and assess CR; do not implement baseline change before approval | PM coordinates → Sponsor / Simulated Client for decision |
+
+### Monitoring metrics: verified fields and fallback collection
+
+The following mapping avoids treating fields or labels as available until their presence and use have been verified in the repository. For reporting, PM may manually count or maintain a temporary report table based on the recorded issue information; the report must state when a metric is manually collected or incomplete.
+
+| Indicator | Calculation / interpretation | Data source and collection method | Owner / cycle |
+|---|---|---|---|
+| Milestone issue completion | Closed mapped Issues ÷ total mapped Issues for the milestone × 100% | GitHub Milestone and Issue status; manually verify WBS mapping in Issue body if needed | PM / Weekly |
+| Overdue open tasks | Open tasks whose recorded Planned finish is before report date | Planned finish in Issue body (not assumed to be a native Due Date field); manual review/count until a filterable field is verified | PM / Weekly |
+| Blocked tasks | Open tasks explicitly identified as blocked | Issue status/body or a verified `blocked` label, if present; manual count if label is not available/verified | PM / Weekly |
+| Open Critical/High defects | Open Bug Issues with Critical or High severity | Bug template Severity field and Issue status; manual review/count if not filterable | PM with BA / Weekly and before release gate |
+| Defect age | Report date − Issue creation date for open defects; report oldest/average only when data supports it | GitHub Issue creation date and severity/status recorded in Bug Issue | PM / Weekly |
+| Planned vs. actual effort variance | Actual effort − planned effort (hours) | Master Plan workbook; only calculate where actual effort is recorded consistently | PM / Weekly |
+| Open Change Requests | Count of CRs still in Open, Review or Pending status | CR Issues and status recorded in issue body/status; manually count until filterability is verified | PM / Weekly |
+
+**Repository field/label limitation:** As of this audit, native Due Date and `blocked`/CR/severity labels have not been confirmed as consistently available/filterable across Issues. Issue templates may contain descriptive fields but that does not guarantee dashboard filtering. Planned finish is currently recorded in Issue content according to the repository repair notes. PM must verify field/label availability before claiming automated metric collection. If unavailable, use a manual weekly count and document the source and limitation.
+
+**Escalation record:** For each escalation, record the related Issue/Risk/CR ID, date, trigger and threshold reached, evidence/source, impact, proposed action, recipient, decision (if any), action owner, target date and status. Escalations are reviewed during the weekly report; Critical defects and baseline-change decisions are handled without waiting for the weekly cycle.
+
+**Scenario check:** If MS-02 is forecast to slip by 2 calendar days and 6 of 16 contingency hours have been used, milestone-slip threshold is met, so PM must assess and escalate to the Project Team. The 50% contingency threshold is not yet met (6/16 = 37.5%). If contingency reaches 8/16 hours while MS-02 remains at risk, that trigger is also met and the PM must escalate the contingency review. Any proposed baseline change is presented to the Sponsor / Simulated Client for decision.
+
+**Status:** These thresholds and collection conventions are proposed internal rules pending team confirmation. They do not claim that GitHub labels or native Due Date fields are already implemented or that the Sponsor has approved these thresholds.
